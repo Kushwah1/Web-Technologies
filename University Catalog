@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Course</title>
+</head align ="center">
+<h2>University course Catalog</h2>
+<body>
+   
+    <table border="1" cellpadding="10" cellspacing="0" align="center">
+         <caption align="center"><h3>Department and Course</h3></caption>
+        <tr>
+            <td align="center"><h3>Department </h3></td>
+            <td align="center"> <h3>Course </h3></td>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>
+                <table >
+                    <ul >
+                       <li>Web DevelopMent</li> 
+                             <ul>
+                                <li>Frontend(HTML,java,JavaScript) </li> 
+                            <li>Backend(Node.js,Express)
+
+                            </li>
+                        </ul>
+                       
+                       <li>Data Science</li>
+                       <ul>
+                        <li>Python Programming</li>
+                        <li>Machine Learing</li>
+                       </ul>
+                    </ul>
+
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>Business Adminitrator</td>
+            <td>
+                <table>
+                    <ul>
+                        <li>Marketing</li>
+                        <ul>
+                            <li>Digital Marketing</li>
+                            <li>Brand Management</li>
+
+                        </ul>
+                        <li>Finance</li>
+                        <ul>
+                            <li>Corporate Finance</li>
+                            <li>Investment Banking</li>
+
+                        </ul>
+                    </ul>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>Engineering </td>
+            <td>
+                <table border="1" cellpadding="10" cellspacing="0" align="center">
+                    <tr>
+                        <td align="center"><h3>Branch</h3></td>
+                        <td align="center">
+                           <h3> Subjects</h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Mechanical</td>
+                        <td>
+                            <ul>
+                                <li>
+                                    Thermodynamics
+                                </li>
+                                <li>Fluid Mechanics</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Civil</td>
+                        <td>
+                            <ul>
+                                <li>Structural engineering</li>
+                                <li>Enviorenment Engineering</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
